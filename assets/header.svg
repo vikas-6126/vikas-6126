@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Vikas S</title>
+  <desc id="d">Vikas S, aspiring software engineer working with backend, full-stack and AI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/>
+      <stop offset="1" stop-color="#0f1f38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+    .node { animation: pulse 3s ease-in-out infinite; }
+    .b { animation-delay: .6s; }
+    .c { animation-delay: 1.2s; }
+    .d { animation-delay: 1.8s; }
+    .flow { stroke-dasharray: 6 10; animation: flow 2.4s linear infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes flow { to { stroke-dashoffset: -32; } }
+    @media (prefers-reduced-motion: reduce) { .node, .flow { animation: none; } }
+  </style>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity=".55"/>
+
+  <text class="mono" x="70" y="82" font-size="18" fill="#22d3ee">&gt; hello, world. I am</text>
+  <text x="66" y="160" font-size="76" font-weight="700" fill="#f8fafc">Vikas S</text>
+  <rect x="70" y="182" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="70" y="224" font-size="25" fill="#cbd5e1">Aspiring Software Engineer</text>
+  <text x="70" y="258" font-size="18" fill="#7dd3fc">Backend  ·  Full-Stack  ·  AI / Generative AI</text>
+
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".8">
+    <path class="flow" d="M790 90 L900 150 L790 215"/>
+    <path class="flow" d="M900 150 L1030 90 L1110 155"/>
+    <path class="flow" d="M900 150 L1030 220 L1110 155"/>
+  </g>
+  <g fill="#0b1120" stroke="#22d3ee" stroke-width="3">
+    <circle class="node" cx="790" cy="90" r="11"/>
+    <circle class="node b" cx="790" cy="215" r="11"/>
+    <circle class="node c" cx="900" cy="150" r="17"/>
+    <circle class="node d" cx="1030" cy="90" r="11"/>
+    <circle class="node b" cx="1030" cy="220" r="11"/>
+    <circle class="node" cx="1110" cy="155" r="13"/>
+  </g>
+</svg>
